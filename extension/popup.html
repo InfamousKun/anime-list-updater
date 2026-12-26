@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Anime List Updater</title>
+<link rel="stylesheet" href="popup.css">
+<body>
+  <header><img src="art.jpg" alt=""><h1>Anime List Updater</h1></header>
+  <p id="status" role="status"></p>
+  <form id="setup" hidden>
+    <ol>
+      <li>Open <a href="https://myanimelist.net/apiconfig" target="_blank">MyAnimeList API settings</a> and create an ID. For App Type choose "other".</li>
+      <li>Use this as the App Redirect URL:<span class="copy"><input id="redirect" readonly aria-label="App Redirect URL"><button id="copy" type="button">Copy</button></span></li>
+      <li>Paste the Client ID it gives you:<input id="clientId" autocomplete="off" required pattern="\s*[0-9a-fA-F]{32}\s*" title="The Client ID has 32 letters and digits." aria-label="Client ID"></li>
+    </ol>
+    <button class="main">Log in to MyAnimeList</button>
+  </form>
+  <ul id="pending"></ul>
+  <button id="logout" type="button" hidden>Log out</button>
+  <script src="popup.js"></script>
+</body>
+</html>

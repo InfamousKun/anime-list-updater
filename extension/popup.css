@@ -1,0 +1,31 @@
+:root { --ink: #0b0a1f; --panel: #1a1840; --line: #6f6bb0; --glow: #b9b4ff; --pink: #ff8fd0; --button: #6a3fd1; --light: #f5f3ff; --soft: #c3bfe6; }
+[hidden] { display: none !important; }
+* { box-sizing: border-box; }
+body { width: 340px; margin: 0; background: var(--ink); color: var(--light); font: 14px/1.5 "Segoe UI", system-ui, sans-serif; }
+/* The artwork fades into the page behind the title. */
+header { position: relative; height: 240px; }
+header img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 0 40%; }
+/* Chrome popups are at most 600px tall, and the login steps need the room. */
+body:has(#setup:not([hidden])) header { height: 160px; }
+header::after { content: ""; position: absolute; inset: 50% 0 0; background: linear-gradient(transparent, var(--ink)); }
+h1 { position: absolute; z-index: 1; bottom: 0; left: 20px; margin: 0; font: 600 25px/1.2 "Sitka Heading", Georgia, serif; text-shadow: 0 1px 10px var(--ink); }
+#status { margin: 8px 20px 16px; }
+#status.error { padding: 10px 12px; border-left: 3px solid var(--pink); background: var(--panel); }
+#setup { padding: 0 20px 20px; }
+ol { margin: 0 0 18px; padding: 0 0 0 18px; color: var(--soft); }
+li + li { margin-top: 14px; }
+li::marker { color: var(--glow); font-weight: 600; }
+a { color: var(--glow); }
+input, button { height: 36px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--light); font: inherit; }
+input { width: 100%; min-width: 0; margin-top: 6px; padding: 0 10px; }
+button { padding: 0 14px; cursor: pointer; }
+button:hover { border-color: var(--glow); }
+.copy { display: flex; gap: 6px; }
+.copy button { flex: none; margin-top: 6px; }
+.main { width: 100%; height: 42px; border-color: var(--button); background: var(--button); font-weight: 600; }
+#pending { margin: 0; padding: 0; list-style: none; }
+#pending li { margin: 0; padding: 14px 20px; border-top: 1px solid var(--panel); }
+#pending p { margin: 2px 0 8px; color: var(--soft); }
+#pending button { height: auto; min-height: 32px; margin: 0 6px 6px 0; padding: 4px 12px; text-align: left; }
+#logout { height: auto; margin: 0 20px 16px; padding: 0; border: 0; background: none; color: var(--soft); text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--light); outline-offset: 2px; }

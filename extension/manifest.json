@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Anime List Updater",
+  "version": "1.0.0",
+  "description": "Saves the episodes you watch on anisuge.tv to your MyAnimeList profile.",
+  "minimum_chrome_version": "116",
+  "permissions": ["identity", "storage"],
+  "host_permissions": ["https://myanimelist.net/*", "https://api.myanimelist.net/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "content_scripts": [
+    { "matches": ["https://anisuge.tv/*"], "js": ["page.js"] },
+    {
+      "matches": ["https://megaplay.buzz/*", "https://vidtube.site/*"],
+      "js": ["player.js"],
+      "all_frames": true,
+      "run_at": "document_start"
+    }
+  ],
+  "icons": { "128": "icon.png" },
+  "action": { "default_title": "Anime List Updater", "default_popup": "popup.html" }
+}
