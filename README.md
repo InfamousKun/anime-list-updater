@@ -62,6 +62,10 @@ There are no dependencies to install. To run the tests with [Node.js](https://no
 node --test
 ```
 
+## Support
+
+[Support me on Ko-fi](https://ko-fi.com/infamouskun)
+
 ## License
 
 The code is [MIT](LICENSE) licensed. The artwork (`extension/art.jpg`, `extension/icon.png` and its appearance in `docs/popup.png`) belongs to its artist, rednote ID 7427430762, is used with permission, and is not covered by the MIT license.
