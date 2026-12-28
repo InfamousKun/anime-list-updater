@@ -14,7 +14,7 @@
 
 You need Google Chrome and a [MyAnimeList](https://myanimelist.net) account.
 
-1. **[Download Anime List Updater](https://github.com/InfamousKun/anime-list-updater/archive/refs/heads/main.zip)**, right-click the zip and choose **Extract All**. Put the folder somewhere it can stay.
+1. **[Download Anime List Updater](https://github.com/InfamousKun/My-Anime-List-Live-Updater/archive/refs/heads/main.zip)**, right-click the zip and choose **Extract All**. Put the folder somewhere it can stay.
 2. In Chrome, open `chrome://extensions` and turn on **Developer mode** at the top right.
 3. Click **Load unpacked** and choose the **`extension`** folder.
 4. Click the Anime List Updater icon in the toolbar (it may be under the puzzle piece) and log in, as described below.
@@ -40,7 +40,7 @@ MyAnimeList asks each person to create their own free Client ID. You only do thi
 |---|---|
 | "MyAnimeList does not recognise this Client ID" | Copy the Client ID again. Don't use the Client Secret. |
 | "MyAnimeList refused the login" | Check that the App Redirect URL on MyAnimeList is exactly the one in the popup, including the final `/`. It changes if you move the folder. |
-| An episode isn't picked up | Refresh the tab and try another video server. If that doesn't help, [open an issue](https://github.com/InfamousKun/anime-list-updater/issues) with the episode link and server name. |
+| An episode isn't picked up | Refresh the tab and try another video server. If that doesn't help, [open an issue](https://github.com/InfamousKun/My-Anime-List-Live-Updater/issues) with the episode link and server name. |
 | "Already up to date" | Your list already has that episode, or the show is marked completed or rewatching. |
 | You were logged out | Log in again. MyAnimeList ends a login that hasn't been used for about a month. |
 
